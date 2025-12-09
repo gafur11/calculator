@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advanced Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <div class="calculator">
+      <div class="calc-header">
+        <h1>Calculator</h1>
+        <div class="header-buttons">
+          <button id="history-toggle" class="icon-btn" title="Toggle history">📜</button>
+          <button id="theme-toggle" class="icon-btn" title="Toggle dark mode">🌙</button>
+        </div>
+      </div>
+
+      <div class="display">
+        <div id="history-preview" class="history-preview"></div>
+        <div id="previous-operand" class="previous-operand"></div>
+        <div id="current-operand" class="current-operand">0</div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn function" data-action="clear-all">AC</button>
+        <button class="btn function" data-action="clear-entry">CE</button>
+        <button class="btn function" data-action="backspace">⌫</button>
+        <button class="btn operator" data-operator="÷">÷</button>
+
+        <button class="btn" data-number="7">7</button>
+        <button class="btn" data-number="8">8</button>
+        <button class="btn" data-number="9">9</button>
+        <button class="btn operator" data-operator="×">×</button>
+
+        <button class="btn" data-number="4">4</button>
+        <button class="btn" data-number="5">5</button>
+        <button class="btn" data-number="6">6</button>
+        <button class="btn operator" data-operator="-">−</button>
+
+        <button class="btn" data-number="1">1</button>
+        <button class="btn" data-number="2">2</button>
+        <button class="btn" data-number="3">3</button>
+        <button class="btn operator" data-operator="+">+</button>
+
+        <button class="btn function" data-action="plus-minus">±</button>
+        <button class="btn" data-number="0">0</button>
+        <button class="btn function" data-action="decimal">.</button>
+        <button class="btn equal" data-action="equals">=</button>
+
+        <button class="btn function wide" data-action="percent">%</button>
+      </div>
+    </div>
+
+    <aside class="history-panel" id="history-panel">
+      <div class="history-header">
+        <span>History</span>
+        <button id="clear-history" class="small-btn">Clear</button>
+      </div>
+      <ul id="history-list"></ul>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
